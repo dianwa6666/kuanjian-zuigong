@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>欧阳剑 · 宽简醉翁 — 国家一级品酒师 | 酒文化大师 | 审美三境说创立者</title>
+<meta name="description" content="欧阳剑（宽简醉翁），国家一级品酒师、四川省酒文化促进会常务副会长、审美三境说理论创立者。传承先祖欧阳修宽简哲学，致力于中国白酒文化价值升维。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #1C1917;
+  --secondary: #44403C;
+  --gold: #CA8A04;
+  --gold-light: #E5A80A;
+  --amber: #B45309;
+  --bg: #FAFAF9;
+  --card: #FFFFFF;
+  --warm: #F5F0EB;
+  --text: #0C0A09;
+  --muted: #78716C;
+  --border: #E7E5E4;
+  --serif: 'Noto Serif SC', serif;
+  --sans: 'Noto Sans SC', sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #F5F0EB; }
+::-webkit-scrollbar-thumb { background: #C9A84C; border-radius: 3px; }
+
+/* Nav */
+.nav { position:fixed; top:1rem; left:50%; transform:translateX(-50%); z-index:1000; width:calc(100% - 2rem); max-width:1100px;
+  background:rgba(28,25,23,0.92); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px);
+  border:1px solid rgba(202,138,4,0.2); border-radius:16px; padding:0.75rem 2rem;
+  display:flex; align-items:center; justify-content:space-between; transition:all 0.4s cubic-bezier(0.25,0.46,0.45,0.94); }
+.nav.hidden { transform:translate(-50%,-120%); }
+.nav-brand { font-family:var(--serif); font-weight:700; font-size:1.15rem; color:#FFF; letter-spacing:0.08em; display:flex; align-items:center; gap:0.5rem; }
+.nav-brand-dot { width:8px; height:8px; border-radius:50%; background:var(--gold); animation:pulse-dot 2s ease-in-out infinite; }
+.nav-links { display:flex; gap:1.8rem; list-style:none; align-items:center; }
+.nav-links a { text-decoration:none; color:#D6D3D1; font-size:0.85rem; letter-spacing:0.06em; transition:color 0.3s; position:relative; }
+.nav-links a::after { content:''; position:absolute; bottom:-4px; left:0; width:0; height:1px; background:var(--gold); transition:width 0.3s; }
+.nav-links a:hover { color:var(--gold-light); }
+.nav-links a:hover::after { width:100%; }
+
+/* Sections */
+.section { padding:6rem 1.5rem; position:relative; overflow:hidden; }
+.container { max-width:1100px; margin:0 auto; position:relative; z-index:1; }
+.section-header { text-align:center; margin-bottom:4rem; }
+.section-label { font-size:0.75rem; text-transform:uppercase; letter-spacing:0.32em; color:var(--gold); font-weight:500; margin-bottom:0.6rem; }
+.section-title { font-family:var(--serif); font-size:clamp(1.8rem,4.5vw,2.8rem); font-weight:700; color:var(--primary); letter-spacing:0.06em; margin-bottom:0.6rem; }
+.section-line { width:48px; height:2px; background:linear-gradient(90deg,transparent,var(--gold),transparent); margin:0 auto; }
+.section-subtitle { color:var(--muted); font-size:0.95rem; margin-top:0.6rem; }
+.bg-warm { background:var(--warm); }
+.bg-dark { background:var(--primary); color:#FAFAF9; }
+.bg-dark .section-title { color:#FAFAF9; }
+.bg-dark .section-subtitle { color:#A8A29E; }
+
+/* Hero */
+.hero { min-height:100vh; display:flex; align-items:center;
+  background:linear-gradient(165deg, #0C0A09 0%, #1C1917 35%, #292524 65%, #1C1917 100%);
+  color:#FAFAF9; position:relative; overflow:hidden; }
+.hero-bg-particles { position:absolute; inset:0; pointer-events:none; }
+.hero-bg-particles .orb { position:absolute; border-radius:50%; filter:blur(80px); opacity:0.15; animation:orb-float 8s ease-in-out infinite; }
+.hero-bg-particles .orb:nth-child(1) { width:400px; height:400px; background:radial-gradient(circle,var(--gold) 0%,transparent 70%); top:-15%; right:-8%; animation-delay:0s; }
+.hero-bg-particles .orb:nth-child(2) { width:300px; height:300px; background:radial-gradient(circle,#B45309 0%,transparent 70%); bottom:-10%; left:-5%; animation-delay:-4s; }
+.hero-bg-particles .orb:nth-child(3) { width:200px; height:200px; background:radial-gradient(circle,#92400E 0%,transparent 70%); top:50%; right:20%; animation-delay:-2s; }
+@keyframes orb-float {
+  0%,100% { transform:translate(0,0) scale(1); }
+  33% { transform:translate(30px,-30px) scale(1.1); }
+  66% { transform:translate(-20px,20px) scale(0.9); }
+}
+
+.hero-container { position:relative; z-index:1; max-width:1100px; margin:0 auto; padding:2rem;
+  display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center; }
+.hero-text { padding-top:3rem; }
+.hero-label-top { display:inline-block; font-size:0.8rem; letter-spacing:0.25em; color:var(--gold); border:1px solid rgba(202,138,4,0.35); border-radius:24px;
+  padding:0.4rem 1.2rem; margin-bottom:1.5rem; text-transform:uppercase; }
+.hero-name { font-family:var(--serif); font-size:clamp(2.8rem,6vw,4.5rem); font-weight:900; letter-spacing:0.12em; color:#FFF; line-height:1.1; margin-bottom:0.4rem; }
+.hero-subtitle { font-size:1.1rem; font-weight:300; color:#D6D3D1; letter-spacing:0.18em; margin-bottom:1.2rem; }
+.hero-divider { width:60px; height:2px; background:var(--gold); margin-bottom:1.2rem; }
+.hero-desc { color:#A8A29E; font-size:0.95rem; line-height:1.9; max-width:380px; margin-bottom:1.8rem; }
+.hero-tags { display:flex; flex-wrap:wrap; gap:0.6rem; }
+.hero-tag { font-size:0.75rem; padding:0.4rem 1rem; border:1px solid rgba(202,138,4,0.25); border-radius:20px;
+  color:var(--gold-light); letter-spacing:0.06em; background:rgba(202,138,4,0.06); transition:all 0.3s; cursor:default; }
+.hero-tag:hover { border-color:var(--gold); background:rgba(202,138,4,0.12); }
+
+/* Hero Image */
+.hero-visual { display:flex; align-items:center; justify-content:center; position:relative; }
+.hero-image-wrapper { position:relative; animation:float 6s ease-in-out infinite; }
+.hero-image-wrapper .glow-ring { position:absolute; inset:-20px; border-radius:50%;
+  border:1.5px solid rgba(202,138,4,0.3); animation:ring-pulse 3s ease-in-out infinite; }
+.hero-image-wrapper .glow-ring:nth-child(2) { inset:-40px; border-color:rgba(202,138,4,0.15); animation-delay:-1.5s; }
+.hero-image { width:clamp(280px,36vw,420px); height:clamp(280px,36vw,420px); border-radius:50%;
+  object-fit:cover; border:3px solid rgba(202,138,4,0.5); box-shadow:0 0 80px rgba(202,138,4,0.15), 0 0 160px rgba(202,138,4,0.05); display:block; }
+@keyframes float {
+  0%,100% { transform:translateY(0); }
+  50% { transform:translateY(-20px); }
+}
+@keyframes ring-pulse {
+  0%,100% { opacity:0.3; transform:scale(1); }
+  50% { opacity:0.8; transform:scale(1.04); }
+}
+@keyframes pulse-dot {
+  0%,100% { opacity:1; }
+  50% { opacity:0.3; }
+}
+
+.hero-scroll-indicator { position:absolute; bottom:2.5rem; left:50%; transform:translateX(-50%);
+  display:flex; flex-direction:column; align-items:center; gap:0.5rem; }
+.hero-scroll-indicator span { font-size:0.7rem; letter-spacing:0.2em; color:#78716C; }
+.hero-scroll-line { width:1px; height:40px; background:linear-gradient(180deg,var(--gold),transparent); animation:scroll-line 2s ease-in-out infinite; }
+@keyframes scroll-line {
+  0%,100% { opacity:0; transform:translateY(-10px); }
+  50% { opacity:1; transform:translateY(5px); }
+}
+
+/* About Section */
+.about-grid { display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:start; }
+.about-text p { color:var(--secondary); font-size:1rem; line-height:2; margin-bottom:1.2rem; }
+.about-text p:first-child { text-indent:2em; }
+.about-highlight { font-family:var(--serif); font-size:1.05rem; color:var(--amber); font-style:italic; }
+.about-card { background:var(--card); border-radius:20px; padding:2.5rem; border:1px solid var(--border);
+  box-shadow:0 4px 24px rgba(0,0,0,0.04); position:relative; overflow:hidden; }
+.about-card::before { content:''; position:absolute; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,var(--gold),var(--amber),transparent); }
+.about-card h3 { font-family:var(--serif); font-size:1.3rem; margin-bottom:1rem; color:var(--primary); }
+.about-card blockquote { font-family:var(--serif); font-size:1.05rem; color:var(--amber); line-height:2;
+  padding:0.8rem 1.2rem; border-left:3px solid var(--gold); margin:1.2rem 0; background:var(--warm); border-radius:0 8px 8px 0; }
+.about-card .mountain-detail { color:var(--muted); font-size:0.9rem; line-height:1.8; }
+.about-card .mountain-detail em { color:var(--amber); font-style:normal; }
+
+/* Parallax Banner */
+.parallax-banner { min-height:420px; background-attachment:fixed; background-position:center; background-size:cover;
+  position:relative; display:flex; align-items:center; justify-content:center; }
+.parallax-banner::before { content:''; position:absolute; inset:0; background:rgba(28,25,23,0.75); }
+.parallax-banner .banner-text { position:relative; z-index:1; text-align:center; color:#FFF; }
+.parallax-banner .banner-quote { font-family:var(--serif); font-size:clamp(1.4rem,3vw,2rem); font-weight:500; letter-spacing:0.06em; line-height:2; max-width:700px; }
+.parallax-banner .banner-author { margin-top:1.5rem; color:var(--gold); font-size:0.95rem; letter-spacing:0.12em; }
+
+/* Three States */
+.three-states { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; }
+.state-card { background:var(--card); border-radius:16px; padding:2.5rem 1.8rem; border:1px solid var(--border);
+  text-align:center; transition:all 0.4s cubic-bezier(0.25,0.46,0.45,0.94); cursor:default;
+  position:relative; overflow:hidden; }
+.state-card::after { content:''; position:absolute; bottom:0; left:0; right:0; height:0;
+  background:linear-gradient(180deg,transparent,rgba(202,138,4,0.04)); transition:height 0.4s; }
+.state-card:hover { transform:translateY(-8px); box-shadow:0 20px 60px rgba(0,0,0,0.1); border-color:var(--gold); }
+.state-card:hover::after { height:100%; }
+.state-number { font-family:var(--serif); font-size:3.5rem; font-weight:900; color:rgba(202,138,4,0.12); line-height:1; margin-bottom:-0.5rem; }
+.state-card h3 { font-family:var(--serif); font-size:1.3rem; font-weight:700; margin-bottom:0.3rem; position:relative; z-index:1; }
+.state-card .state-sub { color:var(--gold); font-size:0.8rem; letter-spacing:0.1em; margin-bottom:1rem; }
+.state-card ul { list-style:none; text-align:left; margin-top:0.8rem; position:relative; z-index:1; }
+.state-card ul li { color:var(--secondary); font-size:0.88rem; padding:0.4rem 0; padding-left:1.2em; position:relative; line-height:1.5; }
+.state-card ul li::before { content:'·'; position:absolute; left:0.2em; color:var(--gold); font-weight:bold; }
+
+/* Articles */
+.articles-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1.25rem; }
+.article-card { background:var(--card); border-radius:14px; padding:1.8rem; border:1px solid var(--border);
+  transition:all 0.35s cubic-bezier(0.25,0.46,0.45,0.94); cursor:pointer;
+  display:flex; flex-direction:column; }
+.article-card:hover { transform:translateY(-4px); box-shadow:0 12px 36px rgba(0,0,0,0.07); border-color:var(--gold); }
+.article-cat { font-size:0.7rem; letter-spacing:0.18em; color:var(--gold); text-transform:uppercase; margin-bottom:0.4rem; font-weight:500; }
+.article-card h4 { font-family:var(--serif); font-size:1.05rem; font-weight:600; line-height:1.5; margin-bottom:0.5rem; flex:1; }
+.article-card p { color:var(--muted); font-size:0.85rem; line-height:1.6; }
+
+/* Book Section */
+.book-wrapper { display:grid; grid-template-columns:auto 1fr; gap:3rem; align-items:center; }
+.book-cover { width:200px; height:270px; background:linear-gradient(145deg, #5C2D0E 0%, #78350F 30%, #451A03 100%);
+  border-radius:4px; display:flex; align-items:center; justify-content:center;
+  font-family:var(--serif); color:var(--gold); font-size:1.6rem; writing-mode:vertical-rl;
+  letter-spacing:0.4em; box-shadow:12px 12px 32px rgba(0,0,0,0.2), inset 0 0 0 2px rgba(202,138,4,0.2);
+  position:relative; flex-shrink:0; margin:0 auto; }
+.book-cover::after { content:''; position:absolute; top:8px; left:8px; right:8px; bottom:8px;
+  border:1px solid rgba(202,138,4,0.25); border-radius:2px; }
+.book-info h3 { font-family:var(--serif); font-size:1.5rem; margin-bottom:0.8rem; }
+.book-info p { color:var(--secondary); line-height:1.9; margin-bottom:0.8rem; }
+.book-progress { display:inline-block; padding:0.4rem 1rem; border-radius:20px; background:rgba(202,138,4,0.08);
+  color:var(--gold); font-size:0.85rem; font-weight:500; }
+
+/* Philosophy */
+.quote-block { max-width:760px; margin:0 auto; padding:3rem 2.5rem; background:var(--card); border-radius:20px;
+  border:1px solid var(--border); border-left:4px solid var(--gold); box-shadow:0 4px 24px rgba(0,0,0,0.04); }
+.quote-block p { font-family:var(--serif); font-size:1.2rem; line-height:2.2; color:var(--primary); font-weight:500; letter-spacing:0.04em; margin-bottom:1rem; }
+.quote-block p:last-of-type { margin-bottom:0; }
+.quote-author { text-align:right; color:var(--gold); font-size:0.9rem; margin-top:1.5rem; font-weight:500; letter-spacing:0.06em; }
+
+/* Timeline */
+.timeline { position:relative; padding-left:3rem; }
+.timeline::before { content:''; position:absolute; left:10px; top:0; bottom:0; width:2px;
+  background:linear-gradient(180deg,var(--gold),#D6D3D1,var(--gold)); }
+.timeline-item { position:relative; margin-bottom:2.5rem; }
+.timeline-item::before { content:''; position:absolute; left:-2.6rem; top:0.5rem; width:14px; height:14px;
+  border-radius:50%; background:var(--card); border:3px solid var(--gold); transition:all 0.3s; }
+.timeline-item:hover::before { background:var(--gold); box-shadow:0 0 12px rgba(202,138,4,0.4); }
+.timeline-year { font-size:0.78rem; color:var(--gold); font-weight:600; letter-spacing:0.15em; margin-bottom:0.2rem; }
+.timeline-title { font-family:var(--serif); font-size:1.1rem; font-weight:600; margin-bottom:0.3rem; }
+.timeline-desc { color:var(--muted); font-size:0.92rem; line-height:1.7; }
+
+/* Contact */
+.contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:2rem; }
+.contact-info { padding:1.5rem; }
+.contact-info h3 { font-family:var(--serif); font-size:1.2rem; margin-bottom:1.5rem; }
+.contact-item { display:flex; align-items:flex-start; gap:0.8rem; margin-bottom:1.2rem; color:var(--secondary); font-size:0.95rem; }
+.contact-icon { flex-shrink:0; width:40px; height:40px; border-radius:50%; background:var(--warm);
+  display:flex; align-items:center; justify-content:center; color:var(--gold); }
+.form-card { background:var(--card); border-radius:20px; padding:2.5rem; border:1px solid var(--border); box-shadow:0 4px 24px rgba(0,0,0,0.04); }
+.form-group { margin-bottom:1.2rem; }
+.form-group label { display:block; font-size:0.88rem; font-weight:500; margin-bottom:0.4rem; color:var(--secondary); }
+.form-group input,.form-group textarea { width:100%; padding:0.8rem 1rem; border:1px solid #D6D3D1; border-radius:10px;
+  font-family:var(--sans); font-size:0.92rem; background:var(--bg); transition:all 0.3s; resize:vertical; }
+.form-group input:focus,.form-group textarea:focus { outline:none; border-color:var(--gold); box-shadow:0 0 0 3px rgba(202,138,4,0.08); }
+.btn { display:inline-flex;align-items:center;gap:0.5rem; padding:0.9rem 2.2rem; border:none; border-radius:10px;
+  font-family:var(--sans); font-size:0.95rem; font-weight:500; cursor:pointer; letter-spacing:0.05em;
+  transition:all 0.3s cubic-bezier(0.25,0.46,0.45,0.94); position:relative; overflow:hidden; }
+.btn-primary { background:linear-gradient(135deg,var(--gold),var(--amber)); color:#FFF; }
+.btn-primary::after { content:''; position:absolute; inset:0; background:linear-gradient(135deg,var(--amber),var(--gold)); opacity:0; transition:opacity 0.3s; }
+.btn-primary:hover::after { opacity:1; }
+.btn-primary span { position:relative; z-index:1; }
+.btn-primary:hover { transform:translateY(-2px); box-shadow:0 8px 28px rgba(181,83,9,0.3); }
+
+/* Footer */
+.footer { background:var(--primary); color:#78716C; text-align:center; padding:3rem 1.5rem; font-size:0.88rem; position:relative; }
+.footer::before { content:''; position:absolute; top:0; left:50%; transform:translateX(-50%); width:60px; height:2px; background:var(--gold); }
+.footer-brand { color:var(--gold); font-family:var(--serif); font-size:1.5rem; margin-bottom:0.5rem; letter-spacing:0.08em; }
+.footer-motto { color:#57534E; margin-top:0.6rem; font-family:var(--serif); font-size:0.9rem; letter-spacing:0.04em; }
+
+/* Scroll Reveal */
+.reveal { opacity:0; transform:translateY(30px); transition:opacity 0.8s ease,transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94); }
+.reveal.visible { opacity:1; transform:translateY(0); }
+.reveal-delay-1 { transition-delay:0.1s; }
+.reveal-delay-2 { transition-delay:0.2s; }
+.reveal-delay-3 { transition-delay:0.3s; }
+.reveal-delay-4 { transition-delay:0.4s; }
+.reveal-delay-5 { transition-delay:0.5s; }
+
+@media(max-width:768px){
+  .nav-links{display:none}
+  .nav{padding:0.75rem 1.2rem}
+  .hero-container{grid-template-columns:1fr;text-align:center;gap:2rem}
+  .hero-text{padding-top:4rem}
+  .hero-desc{margin:0 auto 1.5rem}
+  .hero-tags{justify-content:center}
+  .hero-divider{margin:1rem auto}
+  .hero-image{width:clamp(200px,55vw,300px);height:clamp(200px,55vw,300px)}
+  .about-grid,.three-states,.articles-grid,.book-wrapper,.contact-grid{grid-template-columns:1fr}
+  .book-cover{width:160px;height:220px}
+  .section{padding:3.5rem 1rem}
+  .parallax-banner{min-height:280px;background-attachment:scroll}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-image-wrapper{animation:none}
+  .hero-bg-particles .orb{animation:none}
+  .hero-scroll-line{animation:none}
+  .reveal{transition:none;opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav-brand"><span class="nav-brand-dot"></span>宽简醉翁</div>
+  <ul class="nav-links">
+    <li><a href="#about">宽简哲学</a></li>
+    <li><a href="#sanjing">审美三境</a></li>
+    <li><a href="#articles">文章</a></li>
+    <li><a href="#book">著作</a></li>
+    <li><a href="#career">经历</a></li>
+    <li><a href="#contact">联系</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-bg-particles">
+    <div class="orb"></div>
+    <div class="orb"></div>
+    <div class="orb"></div>
+  </div>
+  <div class="hero-container">
+    <div class="hero-text">
+      <div class="hero-label-top">国家一级品酒师 · 酒文化大师</div>
+      <h1 class="hero-name">欧阳剑</h1>
+      <p class="hero-subtitle">号宽简醉翁 · 审美三境说创立者</p>
+      <div class="hero-divider"></div>
+      <p class="hero-desc">三十余年酒业深耕，从五粮液到泸州老窖，从品酒师到非遗"醉翁酒道"传承人。继承先祖欧阳修"宽简"之道，创立审美三境说，为中国白酒文化价值升维。</p>
+      <div class="hero-tags">
+        <span class="hero-tag">四川省酒文化促进会常务副会长</span>
+        <span class="hero-tag">专家组组长</span>
+        <span class="hero-tag">剑与剑酒文化大师工作室</span>
+        <span class="hero-tag">酿酒工程创新战略联盟酒文化专委会会长</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-image-wrapper">
+        <div class="glow-ring"></div>
+        <div class="glow-ring"></div>
+        <img src="images/profile.png" alt="欧阳剑 · 宽简醉翁" class="hero-image" width="420" height="420">
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-indicator">
+    <span>走进宽简</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+<!-- About: 宽简哲学 -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Kuanjian Philosophy</p>
+      <h2 class="section-title">宽简哲学</h2>
+      <p class="section-subtitle">"宽者，不为苛急；简者，不为繁碎耳。" —— 先祖欧阳修《宋史》</p>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal reveal-delay-1">
+        <p>欧阳剑，四川人，号<strong>宽简醉翁</strong>。先祖为北宋文坛领袖<strong>欧阳修</strong>（醉翁），"宽简"二字正是从先祖的为政之道中继承而来，从半生酒业实践中活出来的生命哲学。</p>
+        <p>北宋年间，有人问欧阳修：为政之道，什么最难？他答：<span class="about-highlight">"吾所谓宽者，不为苛急；简者，不为繁碎耳。"</span> 宽，不是放纵不管，是不苛刻、不急躁；简，不是粗糙省略，是不繁琐、不折腾。</p>
+        <p>在酒厂跑了三十年，从管理岗位退下来后，他搬进<strong>宽简山居</strong>——种菜、扫院、写字、溜狗、喝酒。宽纳四时烟霞，简修三径风月。把日子过成日子，不是过成账本。</p>
+      </div>
+      <div class="about-card reveal reveal-delay-2">
+        <h3>山居日常</h3>
+        <blockquote>"宽纳四时烟霞，朝暮荷锄耕云去；简修三径风月，往来仗酒抱诗眠。"</blockquote>
+        <p class="mountain-detail">这副楹联挂了五年。每天从它下面走过，晴天、雨天、清晨、黄昏。<em>旺仔</em>在菜园里疯跑，把刚冒头的春菜踩倒好几棵；<em>波波</em>蹲在台阶上，眯着眼晒太阳。扫帚靠在院门口，横批四个字：<em>醉翁家法</em>。</p>
+        <p class="mountain-detail" style="margin-top:0.8rem;">粉来了欢迎，粉走了欢送。喝酒不问年份牌子，一口下去舒服就好。宽简二字，不是要记着，是要活出来。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Parallax Banner: 酒 -->
+<div class="parallax-banner" style="background-image:url('images/pexels1.jpg')">
+  <div class="banner-text reveal">
+    <p class="banner-quote">"醉翁之意不在酒，在乎山水之间也。"</p>
+    <p class="banner-author">—— 欧阳修 · 《醉翁亭记》</p>
+  </div>
+</div>
+
+<!-- 审美三境说 -->
+<section class="section bg-warm" id="sanjing">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Aesthetic Tri-State Theory</p>
+      <h2 class="section-title">审美三境说</h2>
+      <p class="section-subtitle">中国酒业价值升维的系统框架 · 三万五千字白皮书 · 2026年泸州首秀</p>
+      <div class="section-line"></div>
+    </div>
+    <div class="three-states">
+      <div class="state-card reveal reveal-delay-1">
+        <div class="state-number">壹</div>
+        <h3>物境</h3>
+        <p class="state-sub">感官与器物 · 审美系统的物质基础</p>
+        <ul>
+          <li>感官美学：风味叙事，色香味格的体验转化</li>
+          <li>器物美学：瓶盒杯空间的无声宣告</li>
+          <li>消费者喝到之前，器物已经替他做了判断</li>
+        </ul>
+      </div>
+      <div class="state-card reveal reveal-delay-2">
+        <div class="state-number">贰</div>
+        <h3>艺境</h3>
+        <p class="state-sub">叙事与场景 · 审美系统的表达层</p>
+        <ul>
+          <li>叙事重构：从历史考古到价值锚定</li>
+          <li>场景革命：从功能消费到仪式体验</li>
+          <li>品牌故事不是说越复杂越好，是说清楚你相信什么</li>
+        </ul>
+      </div>
+      <div class="state-card reveal reveal-delay-3">
+        <div class="state-number">叁</div>
+        <h3>心境</h3>
+        <p class="state-sub">哲学与共鸣 · 审美系统的精神穹顶</p>
+        <ul>
+          <li>不苛不急，不繁不碎——宽简本身就是心境</li>
+          <li>一个人、一个品牌最后能走多远，看心境的厚度</li>
+          <li>酒业下半场：从"物理内卷"转向"系统审美"</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 精选文章 -->
+<section class="section" id="articles">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Selected Articles</p>
+      <h2 class="section-title">文章精选</h2>
+      <p class="section-subtitle">公众号「宽简醉翁」已发布 60 余篇深度文章</p>
+      <div class="section-line"></div>
+    </div>
+    <div class="articles-grid">
+      <div class="article-card reveal reveal-delay-1">
+        <p class="article-cat">理论体系</p>
+        <h4>审美三境说：中国酒业价值升维的系统框架 | 全文首发</h4>
+        <p>三万五千字白皮书，三十年行业洞察与十年山居静思的结晶。</p>
+      </div>
+      <div class="article-card reveal reveal-delay-1">
+        <p class="article-cat">个人哲学</p>
+        <h4>老欧的宽简哲学，从先祖欧阳修到山居日常</h4>
+        <p>从"宽者，不为苛急；简者，不为繁碎"到山居扫院、溜狗、种菜、喝酒。</p>
+      </div>
+      <div class="article-card reveal reveal-delay-2">
+        <p class="article-cat">行业诊断</p>
+        <h4>不是酒不好，是你的"三境"全塌了！行业集体失语十年</h4>
+        <p>"审美三境说"泸州首秀：为什么酒越来越好，消费者却越来越远？</p>
+      </div>
+      <div class="article-card reveal reveal-delay-2">
+        <p class="article-cat">连载著作</p>
+        <h4>情绪的力量 · 连载 — 杯中之物的初始，是身体的记忆</h4>
+        <p>从大脑边缘系统到品酒师的身体直觉，情绪的生物课从一口酒开始。</p>
+      </div>
+      <div class="article-card reveal reveal-delay-3">
+        <p class="article-cat">历史叙事</p>
+        <h4>一座消失的博物馆，竟藏下中国酒业最后的纯真年代</h4>
+        <p>追寻被遗忘的酒文化记忆，那些不该被埋没的行业真纯。</p>
+      </div>
+      <div class="article-card reveal reveal-delay-3">
+        <p class="article-cat">深度分析</p>
+        <h4>光瓶酒三境说：从价格战到价值战，谁在定义2000亿赛道的未来</h4>
+        <p>用审美三境框架诊断光瓶酒赛道，从物境到心境的升维路径。</p>
+      </div>
+      <div class="article-card reveal reveal-delay-4">
+        <p class="article-cat">跨界诊断</p>
+        <h4>审美三境说跨界诊断：白酒行业如何借鉴香氛赛道的价值升维之路</h4>
+        <p>白酒与香氛，两种"液体"的美学共性与价值升维逻辑。</p>
+      </div>
+      <div class="article-card reveal reveal-delay-4">
+        <p class="article-cat">短篇散记</p>
+        <h4>山居闲话：喝酒的人，都不太容易坏</h4>
+        <p>山居生活的醇厚随笔——那些与酒相伴的日常与体悟。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 情绪的力量 -->
+<section class="section bg-warm" id="book">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Serialized Book</p>
+      <h2 class="section-title">《情绪的力量》</h2>
+      <p class="section-subtitle">正在连载 · 一场关于情绪的慢宴 · 每周二、五更新</p>
+      <div class="section-line"></div>
+    </div>
+    <div class="book-wrapper">
+      <div class="book-cover reveal reveal-delay-1">情绪的力量</div>
+      <div class="book-info reveal reveal-delay-2">
+        <h3>一部从品酒师视角读懂情绪的连载著作</h3>
+        <p>2025年冬天，四川省肿瘤医院的走廊里，一份体检报告让欧阳剑站了很久。那一刻他决定写下这本书——不是关于酒的专业品鉴，而是关于<strong>人如何品鉴自己的情绪</strong>。</p>
+        <p>全书约<strong>20万字</strong>，分为物境篇、艺境篇、心境篇三部，以"酒"为核心意象，从大脑边缘系统的"酿酒车间"到身体感知的"物境品鉴"，以品酒师的独特视角解读情绪的生物学基础与生活智慧。</p>
+        <p>情绪如酒——有的辛辣，有的醇厚，有的苦涩，有的回甘。重要的不是评判好坏，而是学会<strong>"品"，而非"喝"</strong>。</p>
+        <span class="book-progress">已连载至第三章：杯中之物的初始，是身体的记忆</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 品酒理念 -->
+<section class="section" id="philosophy">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Core Belief</p>
+      <h2 class="section-title">品酒理念</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="quote-block reveal">
+      <p>"川酒需要建立增强品质自信、文化自信和表达自信。以消费者为中心，结合川菜、川茶融合发展，将川酒深厚的文化底蕴转化为现代的表达方式。</p>
+      <p>酒业竞争的下半场，将从'物理内卷'转向'系统审美'。物境是肉身，艺境是桥梁，心境是穹顶。</p>
+      <p>审美三境，是我给行业开的方子。宽简哲学，是我给自己开的方子。"</p>
+      <p class="quote-author">—— 欧阳剑（宽简醉翁）</p>
+    </div>
+  </div>
+</section>
+
+<!-- 重要经历 -->
+<section class="section bg-warm" id="career">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Career Timeline</p>
+      <h2 class="section-title">重要经历</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal reveal-delay-1">
+        <p class="timeline-year">2018</p>
+        <h3 class="timeline-title">创立成都百年醉翁酒业有限公司</h3>
+        <p class="timeline-desc">注册资本3168万元，以"醉翁之意不在酒，在乎山水之间"的文人情怀，打造具有文化底蕴的白酒品牌。</p>
+      </div>
+      <div class="timeline-item reveal reveal-delay-2">
+        <p class="timeline-year">2022</p>
+        <h3 class="timeline-title">搜狐酒业峰会品鉴官 · 川酒研究院品酒会</h3>
+        <p class="timeline-desc">品评青花郎、水晶剑、迎驾贡酒大师版等顶级名酒。在川酒研究院作为九位行业大咖之一，首次系统阐述"三个自信"理念。</p>
+      </div>
+      <div class="timeline-item reveal reveal-delay-3">
+        <p class="timeline-year">2024</p>
+        <h3 class="timeline-title">诗酒文化专委会 · 酿酒工程创新战略联盟</h3>
+        <p class="timeline-desc">四川省酒文化促进会诗酒文化专委会成立，致贺词强调四川诗酒文化底蕴。受聘为酒文化专业委员会会长。</p>
+      </div>
+      <div class="timeline-item reveal reveal-delay-4">
+        <p class="timeline-year">2026</p>
+        <h3 class="timeline-title">泸州论坛首秀 · 《审美三境说》白皮书发布</h3>
+        <p class="timeline-desc">在首届中国酒业产教融合高质量发展大会上，首次全国性发布"审美三境说"理论框架。同月发布三万五千字全文白皮书。在第二届白酒产业生态链高质量发展论坛作特邀报告。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Contact</p>
+      <h2 class="section-title">商务合作与咨询</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal reveal-delay-1">
+        <h3>联系方式</h3>
+        <div class="contact-item">
+          <div class="contact-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <span>中国 · 四川 · 成都 · 宽简山居</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 013 14.28a19.5 19.5 0 01-6-6A19.79 19.79 0 013.07 5 2 2 0 012-1.72h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <span>成都百年醉翁酒业有限公司</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg></div>
+          <span>四川省酒文化促进会</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
+          <span>公众号：宽简醉翁</span>
+        </div>
+      </div>
+      <div class="form-card reveal reveal-delay-2">
+        <form onsubmit="event.preventDefault();alert('感谢您的留言，我们会尽快回复。');">
+          <div class="form-group">
+            <label for="name">姓名</label>
+            <input type="text" id="name" placeholder="请输入您的姓名" required>
+          </div>
+          <div class="form-group">
+            <label for="email">邮箱</label>
+            <input type="email" id="email" placeholder="请输入您的邮箱" required>
+          </div>
+          <div class="form-group">
+            <label for="message">留言</label>
+            <textarea id="message" rows="4" placeholder="请输入您的留言或合作意向…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary"><span>发送留言</span></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p class="footer-brand">宽简醉翁 · 欧阳剑</p>
+  <p>国家一级品酒师 · 酒文化大师 · 四川省酒文化促进会常务副会长 · 审美三境说创立者</p>
+  <p class="footer-motto">宽纳四时烟霞，朝暮荷锄耕云去；简修三径风月，往来仗酒抱诗眠。</p>
+  <p style="margin-top:1rem;color:#57534E;">&copy; 2026 欧阳剑 · 剑与剑酒文化大师工作室 · 宽简醉翁</p>
+</footer>
+
+<script>
+// Nav scroll behavior
+const nav=document.getElementById('nav');
+let lastScroll=0;
+let scrollTimeout;
+window.addEventListener('scroll',()=>{
+  const y=window.scrollY;
+  if(y>lastScroll&&y>400) nav.classList.add('hidden');
+  else nav.classList.remove('hidden');
+  lastScroll=y;
+  clearTimeout(scrollTimeout);
+  scrollTimeout=setTimeout(()=>nav.classList.remove('hidden'),800);
+});
+
+// Scroll reveal
+const revealObserver=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting) e.target.classList.add('visible');});
+},{threshold:0.12,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+
+// Parallax scroll for banner (throttled)
+const banner=document.querySelector('.parallax-banner');
+if(banner&&window.innerWidth>768){
+  window.addEventListener('scroll',()=>{
+    const scroll=window.scrollY;
+    const bannerTop=banner.offsetTop;
+    const bannerHeight=banner.offsetHeight;
+    if(scroll+window.innerHeight>bannerTop&&scroll<bannerTop+bannerHeight){
+      const offset=(scroll-bannerTop)*0.4;
+      banner.style.backgroundPositionY=`calc(50% + ${offset}px)`;
+    }
+  },{passive:true});
+}
+</script>
+</body>
+</html>
